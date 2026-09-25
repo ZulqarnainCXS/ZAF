@@ -1,0 +1,22 @@
+{
+  "programmes": 524,
+  "courses": 528,
+  "tuition": 530,
+  "igcse": 528,
+  "o-level": 532,
+  "a-level": 529,
+  "online-tuition": 527,
+  "hybrid-learning": 527,
+  "admissions": 523,
+  "about": 528,
+  "mathematics-tuition": 537,
+  "physics-tuition": 539,
+  "chemistry-tuition": 537,
+  "biology-tuition": 532,
+  "english-tuition": 535,
+  "blog": 533,
+  "blog/revision-timetable": 533,
+  "blog/past-paper-practice": 545,
+  "blog/o-level-to-a-level": 546,
+  "blog/online-vs-in-person": 542
+}
